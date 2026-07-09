@@ -1,0 +1,25 @@
+# HR Policy RAG Chatbot — Dependencies
+# Install with: pip install -r requirements.txt
+
+# LangChain core
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# Google Gemini (LLM + Embeddings)
+langchain-google-genai>=2.0.0
+
+# Vector database
+langchain-chroma>=0.1.4
+chromadb>=0.5.0
+
+# Document loaders
+pypdf>=4.0.0
+docx2txt>=0.8
+
+# Streamlit UI
+streamlit>=1.35.0
+
+# Environment management
+python-dotenv>=1.0.0
